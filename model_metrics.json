@@ -1,0 +1,62 @@
+{
+  "selected_model": "Random Forest",
+  "selection_metric": "ROC-AUC",
+  "metrics": {
+    "model": "Random Forest",
+    "accuracy": 0.758695652173913,
+    "precision": 0.5390344460699561,
+    "recall": 0.8434963579604579,
+    "f1": 0.6577409931840311,
+    "roc_auc": 0.8762447893897505
+  },
+  "all_models": [
+    {
+      "model": "Random Forest",
+      "accuracy": 0.758695652173913,
+      "precision": 0.5390344460699561,
+      "recall": 0.8434963579604579,
+      "f1": 0.6577409931840311,
+      "roc_auc": 0.8762447893897505
+    },
+    {
+      "model": "AdaBoost",
+      "accuracy": 0.7251144164759725,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.8047754332169605
+    }
+  ],
+  "features": [
+    "hotel",
+    "lead_time",
+    "arrival_date_year",
+    "arrival_date_month",
+    "arrival_date_week_number",
+    "arrival_date_day_of_month",
+    "stays_in_weekend_nights",
+    "stays_in_week_nights",
+    "adults",
+    "children",
+    "babies",
+    "meal",
+    "country",
+    "market_segment",
+    "distribution_channel",
+    "is_repeated_guest",
+    "previous_cancellations",
+    "previous_bookings_not_canceled",
+    "reserved_room_type",
+    "assigned_room_type",
+    "booking_changes",
+    "deposit_type",
+    "days_in_waiting_list",
+    "customer_type",
+    "adr",
+    "required_car_parking_spaces",
+    "total_of_special_requests"
+  ],
+  "training_rows": 69916,
+  "test_rows": 17480,
+  "note": "Model trained on original cleaned hotel booking records; reservation outcome leakage fields and Faker profile fields excluded."
+}
